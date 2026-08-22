@@ -2,7 +2,8 @@
   "about": {
     "name": "Shweta Pandey",
     "title": "PhD Student, Indian Institute of Science (IISc)",
-"bio": "I am a PhD researcher at the Indian Institute of Science exploring how GPUs can accelerate applications with large data footprints and persistence requirements. My research focuses on designing efficient systems by leveraging heterogeneity across compute, memory, and storage. I have worked extensively on accelerating RocksDB using GPUs across persistent-memory and SSD-backed systems. More recently, I have also worked on request routing and scheduling for LLM serving systems. I received the Google PhD Fellowship in 2022."    "email": "shwetapandey@iisc.ac.in",
+"bio": "I am a PhD researcher at the Indian Institute of Science exploring how GPUs can accelerate applications with large data footprints and persistence requirements. My research focuses on designing efficient systems by leveraging heterogeneity across compute, memory, and storage. I have worked extensively on accelerating RocksDB using GPUs across persistent-memory and SSD-backed systems. More recently, I have also worked on request routing and scheduling for LLM serving systems. I received the Google PhD Fellowship in 2022.",
+    "email": "shwetapandey@iisc.ac.in",
     "location": "Bangalore, India",
     "photo": "shweta2.png"
   },
