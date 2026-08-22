@@ -122,7 +122,23 @@ fetch('content.json')
         emailEl.href = `mailto:${email}`;
       }
     }
-
+// ==== Papers in Preparation ====
+const prepRoot = document.getElementById('papers-in-preparation');
+if (prepRoot) {
+  prepRoot.innerHTML = `
+    <h2>Papers in Preparation</h2>
+    <ul>
+      ${(content.papers_in_preparation || []).map(paper => `
+        <li>
+          <b>${paper.title || ''}</b><br>
+          <em>${paper.authors || ''}</em>
+          ${paper.note ? `<br><span>${paper.note}</span>` : ''}
+          ${paper.description ? `<br>${paper.description}` : ''}
+        </li>
+      `).join('')}
+    </ul>
+  `;
+}
     // ==== Publications ====
     const pubsRoot = document.getElementById('publications');
     if (pubsRoot) {
