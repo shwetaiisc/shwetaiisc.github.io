@@ -1,25 +1,27 @@
 {
   "about": {
-  "name": "Shweta Pandey",
-  "title": "PhD Student, Indian Institute of Science (IISc)",
-  "bio": "I am a PhD researcher at the Indian Institute of Science exploring how GPUs can accelerate applications with large data footprints and persistence requirements. My research focuses on designing efficient systems by leveraging heterogeneity across compute, memory, and storage. I have worked extensively on accelerating RocksDB using GPUs across persistent-memory and SSD-backed systems. More recently, I have also worked on request routing and scheduling for LLM serving systems.",
-  "email": "shwetapandey@iisc.ac.in",
-  "location": "Bangalore, India",
-  "photo": "shweta2.png"
-},
-  "papers_in_preparation": [
-  {
-    "title": "GraSeDB: End-to-End GPU Acceleration for RocksDB on SSDs",
-    "authors": "<b>Shweta Pandey</b>, Arkaprava Basu",
-    "description": "Designed a GPU-accelerated RocksDB for workloads whose data resides on SSDs. GraSeDB moves both foreground requests and background storage operations to the GPU. It caches frequently accessed data in GPU memory and leverages direct GPU–SSD I/O for storage operations. GraSeDB delivers 14.9× higher throughput and 11.2× higher throughput per dollar than CPU RocksDB."
+    "name": "Shweta Pandey",
+    "title": "PhD Student, Indian Institute of Science (IISc)",
+    "bio": "I am a PhD researcher at the Indian Institute of Science exploring how GPUs can accelerate applications with large data footprints and persistence requirements. My research focuses on designing efficient systems by leveraging heterogeneity across compute, memory, and storage. I have worked extensively on accelerating RocksDB using GPUs across persistent-memory and SSD-backed systems. More recently, I have also worked on request routing and scheduling for LLM serving systems.",
+    "email": "shwetapandey@iisc.ac.in",
+    "location": "Bangalore, India",
+    "photo": "shweta2.png"
   },
-  {
-    "title": "PrismLLM: Request Segmentation for Efficient Multi-GPU LLM Serving",
-    "authors": "<b>Shweta Pandey</b>*, Ashwin Kurella*, et al.",
-    "note": "*Equal contribution",
-    "description": "Designed an intra-datacenter request-routing system for LLM serving under strict latency SLOs. PrismLLM routes requests across GPU serving replicas based on prefill length. This separates heterogeneous requests and reduces interference between short- and long-prefill workloads, improving tail latency and serving throughput."
-  }
-],
+
+  "papers_in_preparation": [
+    {
+      "title": "GraSeDB: End-to-End GPU Acceleration for RocksDB on SSDs",
+      "authors": "<b>Shweta Pandey</b>, Arkaprava Basu",
+      "description": "Designed a GPU-accelerated RocksDB for workloads whose data resides on SSDs. GraSeDB moves both foreground requests and background storage operations to the GPU. It caches frequently accessed data in GPU memory and leverages direct GPU–SSD I/O for storage operations. GraSeDB delivers 14.9× higher throughput and 11.2× higher throughput per dollar than CPU RocksDB."
+    },
+    {
+      "title": "PrismLLM: Request Segmentation for Efficient Multi-GPU LLM Serving",
+      "authors": "<b>Shweta Pandey</b>*, Ashwin Kurella*, et al.",
+      "note": "*Equal contribution",
+      "description": "Designed an intra-datacenter request-routing system for LLM serving under strict latency SLOs. PrismLLM routes requests across GPU serving replicas based on prefill length. This separates heterogeneous requests and reduces interference between short- and long-prefill workloads, improving tail latency and serving throughput."
+    }
+  ],
+
   "publications": [
     {
       "title": "HyCache: Hybrid Caching for Accelerating DNN Input Preprocessing Pipelines",
@@ -31,15 +33,15 @@
       }
     },
     {
-  "title": "H-Rocks: Heterogeneous CPU-GPU Accelerated RocksDB on Persistent Memory",
-  "authors": "<b>Shweta Pandey</b>, Arkaprava Basu",
-  "venue": "ACM SIGMOD 2025",
-  "links": {
-    "paper": "https://dl.acm.org/doi/10.1145/3709694",
-    "code": "https://github.com/csl-iisc/H-Rocks-SIGMOD25-artifact",
-    "video": "https://csl.csa.iisc.ac.in/video/hrocks.mp4"
-  }
-}
+      "title": "H-Rocks: Heterogeneous CPU-GPU Accelerated RocksDB on Persistent Memory",
+      "authors": "<b>Shweta Pandey</b>, Arkaprava Basu",
+      "venue": "ACM SIGMOD 2025",
+      "links": {
+        "paper": "https://dl.acm.org/doi/10.1145/3709694",
+        "code": "https://github.com/csl-iisc/H-Rocks-SIGMOD25-artifact",
+        "video": "https://csl.csa.iisc.ac.in/video/hrocks.mp4"
+      }
+    },
     {
       "title": "Scoped Buffered Persistency Models for GPUs",
       "authors": "<b>Shweta Pandey</b>*, Aditya K Kamath*, Arkaprava Basu",
@@ -61,189 +63,212 @@
       }
     }
   ],
+
   "education": [
     {
       "degree": "Ph.D. in Computer Science and Engineering",
       "institution": "Indian Institute of Science, Bangalore",
-      "years": "2021 – Present",
+      "years": "2021 – Present"
     },
     {
-      "degree": "Masters by Research in Computer Science and Engineering",
+      "degree": "Master's by Research in Computer Science and Engineering",
       "institution": "Indian Institute of Science, Bangalore",
-      "years": "2018 – 2021",
+      "years": "2018 – 2021"
     },
     {
-      "degree": "Bachelors in Computer Science and Engineering",
+      "degree": "Bachelor's in Computer Science and Engineering",
       "institution": "UIT (RGPV), Bhopal",
-      "years": "2014 – 2018",
+      "years": "2014 – 2018"
     }
   ],
+
   "experience": [
-  {
-    "role": "Research Intern",
-    "organization": "Microsoft Research India",
-    "years": "2026",
-    "description": "Worked on intra-datacenter request routing and scheduling for LLM serving systems. Designed prefill-aware routing policies to improve throughput and tail latency under strict latency SLOs."
-  },
-  {
-    "role": "Research Intern",
-    "organization": "Adobe Research India",
-    "years": "2024",
-    "description": "Worked on improving the throughput of large-scale text-to-image generation on GPUs through profiling-driven architectural and software optimizations."
-  },
-  {
-    "role": "Software Engineering Intern",
-    "organization": "Smartek Pvt. Ltd.",
-    "years": "2018",
-    "description": "Built components for an airline chatbot, including query parsing, intent recognition, entity extraction, and response generation."
-  }
-],
+    {
+      "role": "Research Intern",
+      "organization": "Microsoft Research India",
+      "years": "2026",
+      "description": "Worked on intra-datacenter request routing and scheduling for LLM serving systems. Designed prefill-aware routing policies to improve throughput and tail latency under strict latency SLOs."
+    },
+    {
+      "role": "Research Intern",
+      "organization": "Adobe Research India",
+      "years": "2024",
+      "description": "Worked on improving the throughput of large-scale text-to-image generation on GPUs through profiling-driven architectural and software optimizations."
+    },
+    {
+      "role": "Software Engineering Intern",
+      "organization": "Smartek Pvt. Ltd.",
+      "years": "2018",
+      "description": "Built components for an airline chatbot, including query parsing, intent recognition, entity extraction, and response generation."
+    }
+  ],
+
   "talks": [
-  {
-    "title": "H-Rocks: CPU-GPU Accelerated RocksDB on Persistent Memory",
-    "event": "ACM India ARCS",
-    "date": "2026",
-    "link": ""
-  },
-  {
-    "title": "H-Rocks: CPU-GPU Accelerated RocksDB on Persistent Memory",
-    "event": "IIT Bombay SysTalk",
-    "date": "2025",
-    "link": "https://www.cse.iitb.ac.in/~biswa/systalksind.html"
-  },
-  {
-    "title": "Scoped Buffered Persistency Models for GPUs",
-    "event": "ACM India ARCS",
-    "date": "2024",
-    "link": ""
-  },
-  {
-    "title": "Leveraging Persistent Memory from a GPU",
-    "event": "ACM India ARCS and IISc EECS Symposium",
-    "date": "2023",
-    "link": ""
-  },
-  {
-    "title": "GPM: Leveraging Persistent Memory from a GPU",
-    "event": "NVMW",
-    "date": "2022",
-    "link": ""
-  }
-],
-"news": [
-  {
-    "date": "2026",
-    "text": "Received the Murthy Govindaraju “Women in Computer Science” Research Endowment Award.",
-    "link": ""
-  },
-  {
-    "date": "2026-06",
-    "text": "Finished my research internship at Microsoft Research India.",
-    "link": ""
-  },
-  {
-    "date": "2026",
-    "text": "Presented H-Rocks at ACM India ARCS.",
-    "link": ""
-  },
-  {
-    "date": "2026-02",
-    "text": "Started my research internship at Microsoft Research India.",
-    "link": ""
-  },
-  {
-    "date": "2025-09",
-    "text": "Presented H-Rocks at SysTalk, IIT Bombay.",
-    "link": "https://www.cse.iitb.ac.in/~biswa/systalksind.html"
-  },
-  {
-    "date": "2025-07",
-    "text": "Presented HyCache at USENIX ATC in Boston.",
-    "link": ""
-  },
-  {
-    "date": "2025-06",
-    "text": "Presented H-Rocks at ACM SIGMOD in Berlin.",
-    "link": ""
-  },
-  {
-    "date": "2025-03",
-    "text": "HyCache accepted at USENIX ATC 2025.",
-    "link": ""
-  },
-  {
-    "date": "2024-12",
-    "text": "H-Rocks accepted at ACM SIGMOD 2025.",
-    "link": ""
-  },
-  {
-    "date": "2024-08",
-    "text": "Finished my research internship at Adobe Research India.",
-    "link": ""
-  },
-  {
-    "date": "2024-05",
-    "text": "Started my research internship at Adobe Research India.",
-    "link": ""
-  }
-],
-"projects": [
-  {
-    "name": "GraSeDB",
-    "description": "End-to-end GPU acceleration for SSD-backed RocksDB, including foreground request processing, GPU-resident caching, and GPU-accelerated background storage operations.",
-    "link": ""
-  },
-  {
-    "name": "PrismLLM",
-    "description": "Prefill-aware intra-datacenter request routing for LLM serving systems with strict latency SLOs.",
-    "link": ""
-  },
-  {
-    "name": "H-Rocks",
-    "description": "Heterogeneous CPU-GPU acceleration of RocksDB on persistent memory.",
-    "link": "https://dl.acm.org/doi/10.1145/3709694"
-  },
-  {
-    "name": "GPU Persistence",
-    "description": "Architectural and programming-system support for accessing persistent memory directly from GPUs, including GPM and scoped buffered persistency models.",
-    "link": ""
-  }
-],
- "awards": [
-  {
-    "title": "Murthy Govindaraju “Women in Computer Science” Research Endowment Award",
-    "year": "2026",
-    "description": "Winner."
-  },
-  {
-    "title": "Google PhD Fellowship",
-    "year": "2022",
-    "description": "One of six recipients worldwide in Software Systems and Networking."
-  },
-  {
-    "title": "EECS Symposium Best Student Presenter Award",
-    "year": "2023",
-    "description": "Best student presenter at the IISc EECS Research Symposium."
-  },
-  {
-    "title": "GATE",
-    "year": "2018",
-    "description": "Scored in the 99.9th percentile."
-  },
-  {
-    "title": "Bachelor's Academic Rank",
-    "year": "2018",
-    "description": "Ranked third in a batch of 1000+ students."
-  }
-],
+    {
+      "title": "H-Rocks: CPU-GPU Accelerated RocksDB on Persistent Memory",
+      "event": "ACM India ARCS",
+      "date": "2026",
+      "link": ""
+    },
+    {
+      "title": "H-Rocks: CPU-GPU Accelerated RocksDB on Persistent Memory",
+      "event": "IIT Bombay SysTalk",
+      "date": "2025",
+      "link": "https://www.cse.iitb.ac.in/~biswa/systalksind.html"
+    },
+    {
+      "title": "Scoped Buffered Persistency Models for GPUs",
+      "event": "ACM India ARCS",
+      "date": "2024",
+      "link": ""
+    },
+    {
+      "title": "Leveraging Persistent Memory from a GPU",
+      "event": "ACM India ARCS and IISc EECS Symposium",
+      "date": "2023",
+      "link": ""
+    },
+    {
+      "title": "GPM: Leveraging Persistent Memory from a GPU",
+      "event": "NVMW",
+      "date": "2022",
+      "link": ""
+    }
+  ],
+
+  "news": [
+    {
+      "date": "2026",
+      "text": "Received the Murthy Govindaraju “Women in Computer Science” Research Endowment Award.",
+      "link": ""
+    },
+    {
+      "date": "2026-06",
+      "text": "Finished my research internship at Microsoft Research India.",
+      "link": ""
+    },
+    {
+      "date": "2026",
+      "text": "Presented H-Rocks at ACM India ARCS.",
+      "link": ""
+    },
+    {
+      "date": "2026-02",
+      "text": "Started my research internship at Microsoft Research India.",
+      "link": ""
+    },
+    {
+      "date": "2025-09",
+      "text": "Presented H-Rocks at SysTalk, IIT Bombay.",
+      "link": "https://www.cse.iitb.ac.in/~biswa/systalksind.html"
+    },
+    {
+      "date": "2025-07",
+      "text": "Presented HyCache at USENIX ATC in Boston.",
+      "link": ""
+    },
+    {
+      "date": "2025-06",
+      "text": "Presented H-Rocks at ACM SIGMOD in Berlin.",
+      "link": ""
+    },
+    {
+      "date": "2025-03",
+      "text": "HyCache accepted at USENIX ATC 2025.",
+      "link": ""
+    },
+    {
+      "date": "2024-12",
+      "text": "H-Rocks accepted at ACM SIGMOD 2025.",
+      "link": ""
+    },
+    {
+      "date": "2024-08",
+      "text": "Finished my research internship at Adobe Research India.",
+      "link": ""
+    },
+    {
+      "date": "2024-05",
+      "text": "Started my research internship at Adobe Research India.",
+      "link": ""
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "GraSeDB",
+      "description": "End-to-end GPU acceleration for SSD-backed RocksDB, including foreground request processing, GPU-resident caching, and GPU-accelerated background storage operations.",
+      "link": ""
+    },
+    {
+      "name": "PrismLLM",
+      "description": "Prefill-aware intra-datacenter request routing for LLM serving systems with strict latency SLOs.",
+      "link": ""
+    },
+    {
+      "name": "H-Rocks",
+      "description": "Heterogeneous CPU-GPU acceleration of RocksDB on persistent memory.",
+      "link": "https://dl.acm.org/doi/10.1145/3709694"
+    },
+    {
+      "name": "GPU Persistence",
+      "description": "Architectural and programming-system support for accessing persistent memory directly from GPUs, including GPM and scoped buffered persistency models.",
+      "link": ""
+    }
+  ],
+
+  "awards": [
+    {
+      "title": "Murthy Govindaraju “Women in Computer Science” Research Endowment Award",
+      "year": "2026",
+      "description": "Winner."
+    },
+    {
+      "title": "Google PhD Fellowship",
+      "year": "2022",
+      "description": "One of six recipients worldwide in Software Systems and Networking."
+    },
+    {
+      "title": "EECS Symposium Best Student Presenter Award",
+      "year": "2023",
+      "description": "Best student presenter at the IISc EECS Research Symposium."
+    },
+    {
+      "title": "GATE",
+      "year": "2018",
+      "description": "Scored in the 99.9th percentile."
+    },
+    {
+      "title": "Bachelor's Academic Rank",
+      "year": "2018",
+      "description": "Ranked third in a batch of 1000+ students."
+    }
+  ],
+
   "contact": {
     "email": "shwetapandey@iisc.ac.in",
     "linkedin": "https://linkedin.com/in/shweta-pandey-2401",
     "github": "https://github.com/shwetaiisc"
   },
+
   "skills": {
-    "programming": ["CUDA", "C", "C++", "Python", "Java (moderate)"],
-    "tools": ["RocksDB", "Nsight Compute", "Nsight Systems", "NvBit"],
+    "programming": [
+      "CUDA",
+      "C",
+      "C++",
+      "Python",
+      "Java"
+    ],
+    "tools": [
+      "RocksDB",
+      "PyTorch",
+      "vLLM",
+      "Nsight Compute",
+      "Nsight Systems",
+      "NVBit",
+      "Linux",
+      "Git"
+    ],
     "coursework": [
       "High Performance Computer Architecture",
       "Distributed Systems",
