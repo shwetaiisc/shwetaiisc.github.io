@@ -194,23 +194,28 @@
     }
   ],
 
-  "projects": [
-    {
-      "name": "GraSeDB",
-      "description": "End-to-end GPU acceleration for SSD-backed RocksDB, including foreground request processing, GPU-resident caching, and GPU-accelerated background storage operations.",
-      "link": ""
-    },
-    {
-      "name": "PrismLLM",
-      "description": "Prefill-aware intra-datacenter request routing for LLM serving systems with strict latency SLOs.",
-      "link": ""
-    },
-    {
-      "name": "GPU Persistence",
-      "description": "Architectural and programming-system support for accessing persistent memory directly from GPUs, including GPM and scoped buffered persistency models.",
-      "link": ""
-    }
-  ],
+"projects": [
+  {
+    "name": "Accelerating OLTP Databases using GPUs",
+    "description": "Explored GPU acceleration for transactional database workloads, focusing on efficiently processing data-intensive OLTP operations on GPUs.",
+    "link": ""
+  },
+  {
+    "name": "Accelerating OLAP Databases with Persistent Memory",
+    "description": "Explored the use of persistent memory to accelerate analytical database workloads with large data footprints.",
+    "link": ""
+  },
+  {
+    "name": "Heterogeneous CPU-GPU Execution for GNNs",
+    "description": "Explored CPU-GPU execution strategies for GNN workloads whose graph datasets exceed GPU memory capacity.",
+    "link": ""
+  },
+  {
+    "name": "Improving Diffusion Model Inference with GPU Multiplexing",
+    "description": "Used GPU profiling and NVIDIA MPS to improve concurrency and throughput for large-scale diffusion-model inference.",
+    "link": ""
+  }
+],
 
   "awards": [
     {
