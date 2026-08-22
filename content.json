@@ -31,15 +31,15 @@
       }
     },
     {
-      "title": "H-Rocks: CPU-GPU Accelerated Heterogeneous RocksDB on Persistent Memory",
-      "authors": "<b>Shweta Pandey</b>, Arkaprava Basu",
-      "venue": "ACM SIGMOD 2025",
-      "links": {
-        "paper": "https://dl.acm.org/doi/10.1145/3709694",
-        "code": "https://github.com/csl-iisc/H-Rocks-SIGMOD25-artifact",
-        "video": "https://csl.csa.iisc.ac.in/video/hrocks.mp4"
-      }
-    },
+  "title": "H-Rocks: Heterogeneous CPU-GPU Accelerated RocksDB on Persistent Memory",
+  "authors": "<b>Shweta Pandey</b>, Arkaprava Basu",
+  "venue": "ACM SIGMOD 2025",
+  "links": {
+    "paper": "https://dl.acm.org/doi/10.1145/3709694",
+    "code": "https://github.com/csl-iisc/H-Rocks-SIGMOD25-artifact",
+    "video": "https://csl.csa.iisc.ac.in/video/hrocks.mp4"
+  }
+}
     {
       "title": "Scoped Buffered Persistency Models for GPUs",
       "authors": "<b>Shweta Pandey</b>*, Aditya K Kamath*, Arkaprava Basu",
@@ -66,75 +66,104 @@
       "degree": "Ph.D. in Computer Science and Engineering",
       "institution": "Indian Institute of Science, Bangalore",
       "years": "2021 – Present",
-      "gpa": "8.3/10"
     },
     {
       "degree": "Masters by Research in Computer Science and Engineering",
       "institution": "Indian Institute of Science, Bangalore",
       "years": "2018 – 2021",
-      "gpa": "8.8/10"
     },
     {
       "degree": "Bachelors in Computer Science and Engineering",
       "institution": "UIT (RGPV), Bhopal",
       "years": "2014 – 2018",
-      "gpa": "8.8/10"
     }
   ],
   "experience": [
-    {
-      "role": "Research Intern",
-      "organization": "Adobe Research, India",
-      "years": "2024",
-      "description": "Worked on improving the throughput of text-to-image generation models using architectural and software-level optimizations for large-scale diffusion transformers."
-    },
-    {
-      "role": "Software Engineering Intern",
-      "organization": "Smartek Pvt. Ltd.",
-      "years": "2018",
-      "description": "Built a chatbot for an airline company using NLP to parse queries, detect intent, and generate responses."
-    }
-  ],
+  {
+    "role": "Research Intern",
+    "organization": "Microsoft Research India",
+    "years": "2026",
+    "description": "Worked on intra-datacenter request routing and scheduling for LLM serving systems. Designed prefill-aware routing policies to improve throughput and tail latency under strict latency SLOs."
+  },
+  {
+    "role": "Research Intern",
+    "organization": "Adobe Research India",
+    "years": "2024",
+    "description": "Worked on improving the throughput of large-scale text-to-image generation on GPUs through profiling-driven architectural and software optimizations."
+  },
+  {
+    "role": "Software Engineering Intern",
+    "organization": "Smartek Pvt. Ltd.",
+    "years": "2018",
+    "description": "Built components for an airline chatbot, including query parsing, intent recognition, entity extraction, and response generation."
+  }
+],
   "talks": [
-    {
-      "title": "H-Rocks: CPU-GPU accelerated RocksDB on Persistent Memory",
-      "event": "IIT Bombay SysTalk",
-      "date": "2025",
-      "link": ""
-    },
-    {
-      "title": "Scoped Buffered Persistency Models for GPUs",
-      "event": "ACM India ARCS",
-      "date": "2024",
-      "link": ""
-    },
-    {
-      "title": "GPM: Leveraging Persistent Memory from a GPU",
-      "event": "NVMW",
-      "date": "2022",
-      "link": ""
-    },
-    {
-      "title": "Leveraging Persistent Memory from a GPU",
-      "event": "ARCS 2023, EECS Symposium 2023",
-      "date": "2023",
-      "link": ""
-    }
-  ],
+  {
+    "title": "H-Rocks: CPU-GPU Accelerated RocksDB on Persistent Memory",
+    "event": "ACM India ARCS",
+    "date": "2026",
+    "link": ""
+  },
+  {
+    "title": "H-Rocks: CPU-GPU Accelerated RocksDB on Persistent Memory",
+    "event": "IIT Bombay SysTalk",
+    "date": "2025",
+    "link": "https://www.cse.iitb.ac.in/~biswa/systalksind.html"
+  },
+  {
+    "title": "Scoped Buffered Persistency Models for GPUs",
+    "event": "ACM India ARCS",
+    "date": "2024",
+    "link": ""
+  },
+  {
+    "title": "Leveraging Persistent Memory from a GPU",
+    "event": "ACM India ARCS and IISc EECS Symposium",
+    "date": "2023",
+    "link": ""
+  },
+  {
+    "title": "GPM: Leveraging Persistent Memory from a GPU",
+    "event": "NVMW",
+    "date": "2022",
+    "link": ""
+  }
+],
 "news": [
-    {
+  {
+    "date": "2026",
+    "text": "Received the Murthy Govindaraju “Women in Computer Science” Research Endowment Award.",
+    "link": ""
+  },
+  {
+    "date": "2026-06",
+    "text": "Finished my research internship at Microsoft Research India.",
+    "link": ""
+  },
+  {
+    "date": "2026",
+    "text": "Presented H-Rocks at ACM India ARCS.",
+    "link": ""
+  },
+  {
+    "date": "2026-02",
+    "text": "Started my research internship at Microsoft Research India.",
+    "link": ""
+  },
+  {
     "date": "2025-09",
     "text": "Presented H-Rocks at SysTalk, IIT Bombay.",
     "link": "https://www.cse.iitb.ac.in/~biswa/systalksind.html"
   },
   {
     "date": "2025-07",
-    "text": "Presented HyCache at USENIX ATC (Boston).",
+    "text": "Presented HyCache at USENIX ATC in Boston.",
     "link": ""
   },
   {
     "date": "2025-06",
-    "text": "Presented H-Rocks at SIGMOD (Berlin).",
+    "text": "Presented H-Rocks at ACM SIGMOD in Berlin.",
     "link": ""
   },
   {
@@ -144,69 +173,69 @@
   },
   {
     "date": "2024-12",
-    "text": "H-Rocks accepted at SIGMOD 2025.",
+    "text": "H-Rocks accepted at ACM SIGMOD 2025.",
     "link": ""
   },
   {
     "date": "2024-08",
-    "text": "Finished my internship at Adobe Research.",
-    "link": "https://research.adobe.com/person/subrata-mitra/"
+    "text": "Finished my research internship at Adobe Research India.",
+    "link": ""
   },
   {
     "date": "2024-05",
-    "text": "Started my internship at Adobe Research.",
-    "link": "https://research.adobe.com/person/subrata-mitra/"
-  }
-],
-  "projects": [
-  {
-    "name": "Optimizing Text-to-Image Generation Inference",
-    "description": "Architectural and software-level optimizations for accelerating large-scale diffusion transformer pipelines and improving end-to-end inference throughput on GPUs.",
-    "link": ""
-  },
-  {
-    "name": "LLVM Compiler Optimization for Automatic Parallel Code Generation",
-    "description": "Analyzed and enhanced cost models for OpenMP-based parallelization in LLVM to improve automatic parallel code generation.",
-    "link": ""
-  },
-  {
-    "name": "Non-Volatile Memory (NVM) Database",
-    "description": "Designed and evaluated storage engines that efficiently leverage NVM for durability and performance, with a focus on GPU-accelerated access and persistency models.",
-    "link": ""
-  },
-  {
-    "name": "Cache Replacement Policies for NVM",
-    "description": "Conducted a comparative survey of cache replacement policies tailored for non-volatile memory and their impact on persistence-aware caching.",
-    "link": ""
-  },
-  {
-    "name": "Static Analysis for Null Pointer Detection",
-    "description": "Built a static analysis framework to identify potential null pointer dereferences using data flow and control flow analysis techniques.",
+    "text": "Started my research internship at Adobe Research India.",
     "link": ""
   }
 ],
-  "awards": [
-    {
-      "title": "Google PhD Fellowship",
-      "year": "2022",
-      "description": "One of six awarded in the category of Software Systems and Networking."
-    },
-    {
-      "title": "EECS Symposium Best Presenter",
-      "year": "2023",
-      "description": "Best student presenter award at IISc’s EECS Symposium."
-    },
-    {
-      "title": "GATE 2018 Top Percentile",
-      "year": "2018",
-      "description": "Scored in the 99.9 percentile in the GATE exam."
-    },
-    {
-      "title": "Bachelors Rank Holder",
-      "year": "2018",
-      "description": "Ranked 3rd among 1000+ students in the Institute."
-    }
-  ],
+"projects": [
+  {
+    "name": "GraSeDB",
+    "description": "End-to-end GPU acceleration for SSD-backed RocksDB, including foreground request processing, GPU-resident caching, and GPU-accelerated background storage operations.",
+    "link": ""
+  },
+  {
+    "name": "PrismLLM",
+    "description": "Prefill-aware intra-datacenter request routing for LLM serving systems with strict latency SLOs.",
+    "link": ""
+  },
+  {
+    "name": "H-Rocks",
+    "description": "Heterogeneous CPU-GPU acceleration of RocksDB on persistent memory.",
+    "link": "https://dl.acm.org/doi/10.1145/3709694"
+  },
+  {
+    "name": "GPU Persistence",
+    "description": "Architectural and programming-system support for accessing persistent memory directly from GPUs, including GPM and scoped buffered persistency models.",
+    "link": ""
+  }
+],
+ "awards": [
+  {
+    "title": "Murthy Govindaraju “Women in Computer Science” Research Endowment Award",
+    "year": "2026",
+    "description": "Winner."
+  },
+  {
+    "title": "Google PhD Fellowship",
+    "year": "2022",
+    "description": "One of six recipients worldwide in Software Systems and Networking."
+  },
+  {
+    "title": "EECS Symposium Best Student Presenter Award",
+    "year": "2023",
+    "description": "Best student presenter at the IISc EECS Research Symposium."
+  },
+  {
+    "title": "GATE",
+    "year": "2018",
+    "description": "Scored in the 99.9th percentile."
+  },
+  {
+    "title": "Bachelor's Academic Rank",
+    "year": "2018",
+    "description": "Ranked third in a batch of 1000+ students."
+  }
+],
   "contact": {
     "email": "shwetapandey@iisc.ac.in",
     "linkedin": "https://linkedin.com/in/shweta-pandey-2401",
