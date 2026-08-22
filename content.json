@@ -16,8 +16,8 @@
     {
       "title": "PrismLLM: Request Segmentation for Efficient Multi-GPU LLM Serving",
       "authors": "<b>Shweta Pandey</b>*, Ashwin Kurella*, et al.",
-      "note": "*Equal contribution",
-      "description": "Designed an intra-datacenter request-routing system for LLM serving under strict latency SLOs. PrismLLM routes requests across GPU serving replicas based on prefill length. This separates heterogeneous requests and reduces interference between short- and long-prefill workloads, improving tail latency and serving throughput."
+      "description": "Designed an intra-datacenter request-routing system for LLM serving under strict latency SLOs. PrismLLM routes requests across GPU serving replicas based on prefill length. This separates heterogeneous requests and reduces interference between short- and long-prefill workloads, improving tail latency and serving throughput.",
+      "note": "*Equal contribution"
     }
   ],
 
