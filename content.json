@@ -200,11 +200,6 @@
       "link": ""
     },
     {
-      "name": "H-Rocks",
-      "description": "Heterogeneous CPU-GPU acceleration of RocksDB on persistent memory.",
-      "link": "https://dl.acm.org/doi/10.1145/3709694"
-    },
-    {
       "name": "GPU Persistence",
       "description": "Architectural and programming-system support for accessing persistent memory directly from GPUs, including GPM and scoped buffered persistency models.",
       "link": ""
