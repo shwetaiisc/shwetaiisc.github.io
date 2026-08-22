@@ -21,7 +21,6 @@
       "description": "Designed an intra-datacenter request-routing system for LLM serving under strict latency SLOs. PrismLLM routes requests across GPU serving replicas based on prefill length. This separates heterogeneous requests and reduces interference between short- and long-prefill workloads, improving tail latency and serving throughput."
     }
   ],
-  ],
 
   "publications": [
     {
