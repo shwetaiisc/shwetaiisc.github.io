@@ -97,7 +97,8 @@ fetch('content.json')
       const { photo, name, title, bio, location, email } = content.about;
 
       const photoEl = document.getElementById('about-photo');
-      if (photoEl && photo) photoEl.src = photo;
+      // Only swap if different from the HTML src; reassigning src reloads the image (visible flicker)
+      if (photoEl && photo && photoEl.getAttribute('src') !== photo) photoEl.src = photo;
 
       const nameEl = document.getElementById('about-name');
       if (nameEl && name) nameEl.textContent = name;
@@ -111,7 +112,11 @@ fetch('content.json')
       }
 
       const bioEl = document.getElementById('about-bio');
-      if (bioEl && bio) bioEl.textContent = bio;
+      if (bioEl && bio) {
+        // Escape HTML, then render **bold** markdown
+        const esc = bio.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        bioEl.innerHTML = esc.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+      }
 
       const locEl = document.getElementById('about-location');
       if (locEl && location) locEl.textContent = location;
@@ -182,7 +187,7 @@ if (prepRoot) {
           ${(content.experience || []).map(exp => `
             <li>
               <b>${exp.role || ''}</b>, ${exp.organization || ''} <span style="color:#888">(${exp.years || ''})</span>
-              <br>${exp.description || ''}
+              ${exp.description ? `<br>${exp.description}` : ''}
             </li>
           `).join('')}
         </ul>
@@ -266,7 +271,10 @@ if (awardRoot) {
         <ul>
           <li><b>Email:</b> <a href="mailto:${content.contact.email}">${content.contact.email}</a></li>
           ${content.contact.linkedin ? `<li><b>LinkedIn:</b> <a href="${content.contact.linkedin}" target="_blank" rel="noopener">${content.contact.linkedin}</a></li>` : ''}
-          <li><b>GitHub:</b> <a href="${content.contact.github}" target="_blank" rel="noopener">${content.contact.github}</a></li>
+          ${content.contact.github ? `<li><b>GitHub:</b> <a href="${content.contact.github}" target="_blank" rel="noopener">${content.contact.github}</a></li>` : ''}
+          ${content.contact.scholar ? `<li><b>Google Scholar:</b> <a href="${content.contact.scholar}" target="_blank" rel="noopener">Profile</a></li>` : ''}
+          ${content.contact.dblp ? `<li><b>DBLP:</b> <a href="${content.contact.dblp}" target="_blank" rel="noopener">Profile</a></li>` : ''}
+          ${content.contact.cv ? `<li><b>CV:</b> <a href="${content.contact.cv}" target="_blank" rel="noopener">PDF</a></li>` : ''}
         </ul>
       `;
     }
