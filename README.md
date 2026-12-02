@@ -20,9 +20,10 @@ Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and
 
 All of these can be edited directly in the GitHub web editor.
 
-## Local override
+## Local overrides
 
-`_includes/news.liquid` overrides the theme's news list to show dates as "Mon YYYY" instead of "Mon DD, YYYY".
+- `_includes/news.liquid` overrides the theme's news list to show dates as "Mon YYYY" instead of "Mon DD, YYYY".
+- `_layouts/about.liquid` overrides the home page layout to capitalize the "News" and "Selected Publications" headings.
 
 ## Preview locally (optional)
 
