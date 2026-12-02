@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Senior Researcher, <a href='https://www.microsoft.com/en-us/research/lab/microsoft-research-india/'>Microsoft Research India</a> · PhD candidate, <a href='https://www.csa.iisc.ac.in/'>CSA, IISc Bangalore</a>
+subtitle: Senior Researcher, <a href='https://www.microsoft.com/en-us/research/lab/microsoft-research-india/'>Microsoft Research India</a>
 
 profile:
   align: right
@@ -23,6 +23,6 @@ latest_posts:
   enabled: false
 ---
 
-I am a Senior Researcher at [Microsoft Research India](https://www.microsoft.com/en-us/research/lab/microsoft-research-india/) and a PhD candidate at the [Indian Institute of Science](https://www.csa.iisc.ac.in/), exploring how GPUs can accelerate applications with large data footprints and persistence requirements. My research focuses on designing efficient systems by leveraging heterogeneity across compute, memory, and storage. I have worked extensively on accelerating RocksDB using GPUs across persistent-memory and SSD-backed systems. More recently, I have also worked on request routing and scheduling for LLM serving systems.
+I am a Senior Researcher at [Microsoft Research India](https://www.microsoft.com/en-us/research/lab/microsoft-research-india/), exploring how GPUs can accelerate applications with large data footprints and persistence requirements. My research focuses on designing efficient systems by leveraging heterogeneity across compute, memory, and storage. I have worked extensively on accelerating RocksDB using GPUs across persistent-memory and SSD-backed systems. More recently, I have also worked on request routing and scheduling for LLM serving systems.
 
-I am completing my PhD with [Prof. Arkaprava Basu](https://www.csa.iisc.ac.in/~arkapravab/) at the [Department of Computer Science and Automation, IISc](https://www.csa.iisc.ac.in/). I received the **Google PhD Fellowship** in 2022.
+I was a PhD scholar at the [Department of Computer Science and Automation, Indian Institute of Science (IISc)](https://www.csa.iisc.ac.in/), advised by [Prof. Arkaprava Basu](https://www.csa.iisc.ac.in/~arkapravab/). During my PhD, I received the **Google PhD Fellowship** (2022).
