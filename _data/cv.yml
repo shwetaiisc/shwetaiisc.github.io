@@ -1,0 +1,115 @@
+cv:
+  name: Shweta Pandey
+  label: Senior Researcher, Microsoft Research India
+  email: shwetapandey@iisc.ac.in
+  location: Bangalore, India
+  image: ""
+  summary: Systems researcher working on GPU acceleration for data-intensive storage systems, persistent memory, and LLM serving.
+
+  social_networks:
+    - network: GitHub
+      username: shwetaiisc
+    - network: LinkedIn
+      username: shweta-pandey-2401
+
+  sections:
+    Education:
+      - institution: Indian Institute of Science, Bangalore
+        location: Bangalore, India
+        url: https://www.csa.iisc.ac.in/
+        area: Computer Science and Engineering
+        studyType: PhD
+        start_date: 2021
+        end_date: present
+
+      - institution: Indian Institute of Science, Bangalore
+        location: Bangalore, India
+        url: https://www.csa.iisc.ac.in/
+        area: Computer Science and Engineering
+        studyType: Master's by Research
+        start_date: 2018
+        end_date: 2021
+
+      - institution: UIT (RGPV), Bhopal
+        location: Bhopal, India
+        area: Computer Science and Engineering
+        studyType: Bachelor's
+        start_date: 2014
+        end_date: 2018
+
+    Experience:
+      - company: Microsoft Research India
+        position: Senior Researcher
+        location: Bangalore, India
+        start_date: 2026-12
+        end_date: present
+
+      - company: Microsoft Research India
+        position: Research Intern
+        location: Bangalore, India
+        start_date: 2026-02
+        end_date: 2026-06
+        summary: Worked on intra-datacenter request routing and scheduling for LLM serving systems. Designed prefill-aware routing policies to improve throughput and tail latency under strict latency SLOs.
+
+      - company: Adobe Research India
+        position: Research Intern
+        location: Bangalore, India
+        start_date: 2024-05
+        end_date: 2024-08
+        summary: Worked on improving the throughput of large-scale text-to-image generation on GPUs through profiling-driven architectural and software optimizations.
+
+      - company: Smartek Pvt. Ltd.
+        position: Software Engineering Intern
+        start_date: 2018
+        end_date: 2018
+        summary: Built components for an airline chatbot, including query parsing, intent recognition, entity extraction, and response generation.
+
+    Awards:
+      - title: Murthy Govindaraju “Women in Computer Science” Research Endowment Award
+        date: 2026
+
+      - title: EECS Symposium Best Student Presenter Award
+        awarder: Indian Institute of Science
+        date: 2023
+        summary: Best student presenter at the IISc EECS Research Symposium.
+
+      - title: Google PhD Fellowship
+        awarder: Google
+        date: 2022
+        summary: One of six recipients worldwide in Software Systems and Networking.
+
+      - title: GATE
+        date: 2018
+        summary: Scored in the 99.9th percentile.
+
+      - title: Bachelor's Academic Rank
+        date: 2018
+        summary: Ranked third in a batch of 1000+ students.
+
+    Talks:
+      - bullet: "**H-Rocks: CPU-GPU Accelerated RocksDB on Persistent Memory**: ACM India ARCS (2026); IIT Bombay SysTalk (2025)"
+      - bullet: "**Scoped Buffered Persistency Models for GPUs**: ACM India ARCS (2024)"
+      - bullet: "**Leveraging Persistent Memory from a GPU**: ACM India ARCS and IISc EECS Symposium (2023)"
+      - bullet: "**GPM: Leveraging Persistent Memory from a GPU**: NVMW (2022)"
+
+    Projects:
+      - name: Accelerating OLTP Databases using GPUs
+        summary: Explored GPU acceleration for transactional database workloads, focusing on efficiently processing data-intensive OLTP operations on GPUs.
+
+      - name: Accelerating OLAP Databases with Persistent Memory
+        summary: Explored the use of persistent memory to accelerate analytical database workloads with large data footprints.
+
+      - name: Heterogeneous CPU-GPU Execution for GNNs
+        summary: Explored CPU-GPU execution strategies for GNN workloads whose graph datasets exceed GPU memory capacity.
+
+      - name: Improving Diffusion Model Inference with GPU Multiplexing
+        summary: Used GPU profiling and NVIDIA MPS to improve concurrency and throughput for large-scale diffusion-model inference.
+
+    Skills:
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "CUDA, C, C++, Python, Java"
+
+      - name: Tools
+        icon: fa-solid fa-screwdriver-wrench
+        keywords: "RocksDB, PyTorch, vLLM, Nsight Compute, Nsight Systems, NVBit, Linux, Git"

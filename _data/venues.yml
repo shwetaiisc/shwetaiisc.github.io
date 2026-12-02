@@ -1,0 +1,12 @@
+# Badge colours/links for the "abbr" field in _bibliography/papers.bib
+"ATC":
+  url: https://www.usenix.org/conferences/byname/131
+  color: "#b5302d"
+
+"SIGMOD":
+  url: https://sigmod.org/
+  color: "#00369f"
+
+"ASPLOS":
+  url: https://www.asplos-conference.org/
+  color: "#2a7f62"
