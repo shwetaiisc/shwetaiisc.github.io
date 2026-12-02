@@ -24,7 +24,7 @@ All of these can be edited directly in the GitHub web editor.
 ## Local overrides
 
 - `_includes/news.liquid` overrides the theme's news list to show dates as "Mon YYYY" instead of "Mon DD, YYYY".
-- `_layouts/about.liquid` overrides the home page layout to capitalize the "News", "Latest Posts" and "Selected Publications" headings.
+- `_layouts/about.liquid` overrides the home page layout to capitalize the "News", "Latest Posts" and "Selected Publications" headings, and to hide "Latest Posts" until there is at least one post.
 
 ## Preview locally (optional)
 
