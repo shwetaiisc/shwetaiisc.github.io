@@ -20,7 +20,9 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: false
+  enabled: true
+  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
+  limit: 3 # leave blank to include all the blog posts
 ---
 
 I am a Senior Researcher at [Microsoft Research India](https://www.microsoft.com/en-us/research/lab/microsoft-research-india/), exploring how GPUs can accelerate applications with large data footprints and persistence requirements. My research focuses on designing efficient systems by leveraging heterogeneity across compute, memory, and storage. I have worked extensively on accelerating RocksDB using GPUs across persistent-memory and SSD-backed systems. More recently, I have also worked on request routing and scheduling for LLM serving systems.

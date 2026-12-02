@@ -16,6 +16,7 @@ Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and
 | CV PDF | `assets/pdf/Shweta_CV_PhD.pdf` |
 | Email, Scholar, GitHub, LinkedIn icons | `_data/socials.yml` |
 | Venue badge colours (ATC, SIGMOD, ...) | `_data/venues.yml` |
+| Blog posts | `_posts/` (one file per post, named `YYYY-MM-DD-title.md`; see `_drafts/example-post.md`) |
 | Site-wide settings (name, description, SEO) | `_config.yml` |
 
 All of these can be edited directly in the GitHub web editor.
@@ -23,7 +24,7 @@ All of these can be edited directly in the GitHub web editor.
 ## Local overrides
 
 - `_includes/news.liquid` overrides the theme's news list to show dates as "Mon YYYY" instead of "Mon DD, YYYY".
-- `_layouts/about.liquid` overrides the home page layout to capitalize the "News" and "Selected Publications" headings.
+- `_layouts/about.liquid` overrides the home page layout to capitalize the "News", "Latest Posts" and "Selected Publications" headings.
 
 ## Preview locally (optional)
 
