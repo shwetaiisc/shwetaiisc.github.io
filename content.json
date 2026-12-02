@@ -10,9 +10,9 @@
 
   "papers_in_preparation": [
     {
-      "title": "GraSeDB: End-to-End GPU Acceleration for RocksDB on SSDs",
+      "title": "Rocky: End-to-End GPU Acceleration for RocksDB on SSDs",
       "authors": "<b>Shweta Pandey</b>, Arkaprava Basu",
-      "description": "Designed a GPU-accelerated RocksDB for workloads whose data resides on SSDs. GraSeDB moves both foreground requests and background storage operations to the GPU. It caches frequently accessed data in GPU memory and leverages direct GPU–SSD I/O for storage operations. GraSeDB delivers 14.9× higher throughput and 11.2× higher throughput per dollar than CPU RocksDB."
+      "description": "Designed a GPU-accelerated RocksDB for workloads whose data resides on SSDs. Rocky moves both foreground requests and background storage operations to the GPU. It caches frequently accessed data in GPU memory and leverages direct GPU–SSD I/O for storage operations. Rocky delivers 14.9× higher throughput and 11.2× higher throughput per dollar than CPU RocksDB."
     },
     {
       "title": "PrismLLM: Request Segmentation for Efficient Multi-GPU LLM Serving",
