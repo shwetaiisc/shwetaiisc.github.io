@@ -1,7 +1,6 @@
 cv:
   name: Shweta Pandey
   label: Senior Researcher, Microsoft Research India
-  email: shwetapandey@iisc.ac.in
   location: Bangalore, India
   image: ""
   summary: Systems researcher working on GPU acceleration for data-intensive storage systems, persistent memory, and LLM serving.
